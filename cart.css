@@ -1,0 +1,34 @@
+
+/* ===== 1. General ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #fff0f5;
+    font-family: Arial, sans-serif;
+    color: #444;
+}
+
+
+/* ===== 2. Cart Container ===== */
+
+.cart-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+/* ===== 3. Cart Header ===== */
+
+.cart-container h1 {
+    text-align: center;
+    color: #b76e79;
+}
+
+.cart-container > p {
+    text-align: center;
+}

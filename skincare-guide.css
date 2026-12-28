@@ -1,0 +1,394 @@
+/* ===== 1. General ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #fff0f5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #4b3038;
+}
+
+
+/* ===== 2. Hero Section ===== */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.hero-content {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-content h1 {
+    color: #9b5069;
+    font-size: 38px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #765660;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+    border-radius: 18px;
+}
+
+
+/* ===== 3. Navbar ===== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #fff0f5;
+    padding: 6px 20px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 20px;
+    box-shadow: 0 2px 10px rgba(75, 48, 56, 0.08);
+}
+
+.navbar-logo {
+    width: 75px;
+    height: 70px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.links {
+    background-color: #fff8fa;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 1;
+    border-radius: 12px;
+}
+
+.links a {
+    color: #4b3038;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0 18px;
+    transition: color 0.3s ease;
+}
+
+.links a:hover {
+    color: #b85f7d;
+}
+
+.links .account-icon,
+.links .account-icone,
+.links .cart-icon {
+    color: #9b5069;
+    font-size: 24px;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.links .account-icon:hover,
+.links .account-icone:hover,
+.links .cart-icon:hover {
+    color: #b85f7d;
+}
+
+.navbar h1 {
+    color: #9b5069;
+    font-size: 42px;
+}
+
+
+/* ===== 4. Shared Section Headings ===== */
+
+.skin-type,
+.skincare-routine,
+.skincare-tips {
+    padding: 45px 20px;
+    margin: 30px auto;
+}
+
+.skin-type-content,
+.routine-content,
+.tips-content {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.skin-type-content h2,
+.routine-content h2,
+.tips-content h2,
+.closing-content h2 {
+    color: #9b5069;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.skin-type-content p,
+.routine-content p,
+.tips-content p {
+    color: #765660;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ===== 5. Skin Type Cards ===== */
+
+.skin-type-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.skin-type-card {
+    flex: 1 1 220px;
+    max-width: 250px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #f1d6df;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(75, 48, 56, 0.06);
+    text-align: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.skin-type-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(75, 48, 56, 0.12);
+}
+
+.skin-type-card h3 {
+    color: #9b5069;
+    font-size: 21px;
+}
+
+.skin-type-card p {
+    color: #765660;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ===== 6. Skincare Routine ===== */
+
+.routine-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.routine-card {
+    width: 210px;
+    background-color: #ffffff;
+    border: 1px solid #f1d6df;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(75, 48, 56, 0.06);
+    text-align: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.routine-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(75, 48, 56, 0.12);
+}
+
+.routine-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    background-color: #fff8fa;
+}
+
+.routine-card h3 {
+    color: #9b5069;
+    font-size: 18px;
+    padding: 0 10px;
+}
+
+.routine-card p {
+    color: #765660;
+    font-size: 14px;
+    line-height: 1.7;
+    padding: 0 15px 15px;
+}
+
+
+/* ===== 7. Skincare Tips ===== */
+
+.tips-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.tip-card {
+    flex: 1 1 220px;
+    max-width: 250px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #f1d6df;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(75, 48, 56, 0.06);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(75, 48, 56, 0.12);
+}
+
+.tip-card h3 {
+    color: #9b5069;
+    font-size: 19px;
+}
+
+.tip-card p {
+    color: #765660;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* ===== 8. Closing Section ===== */
+
+.closing-section {
+    background-color: #fff8fa;
+    border: 1px solid #f1d6df;
+    padding: 45px 20px;
+    margin: 40px auto 20px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(75, 48, 56, 0.06);
+}
+
+.closing-content h2 {
+    margin-top: 0;
+}
+
+.closing-content p {
+    color: #765660;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* ===== 9. Mobile Responsive ===== */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .links a {
+        margin: 8px;
+        font-size: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        gap: 25px;
+        margin: 25px auto;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .skin-type-container,
+    .routine-container,
+    .tips-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skin-type-card,
+    .routine-card,
+    .tip-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .skin-type-content h2,
+    .routine-content h2,
+    .tips-content h2,
+    .closing-content h2 {
+        font-size: 25px;
+    }
+
+    .closing-section {
+        padding: 30px 15px;
+    }
+}

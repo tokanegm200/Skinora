@@ -1,0 +1,311 @@
+/* ===== 1. General ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fff0f5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #4b3038;
+}
+
+
+/* ===== 2. Navbar ===== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #fff0f5;
+    padding: 6px 6.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+    box-shadow: 0 2px 10px rgba(75, 48, 56, 0.08);
+}
+
+.navbar-logo {
+    width: 75px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.links {
+    background-color: transparent;
+    padding: 12px 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 1;
+    border-radius: 12px;
+}
+
+.links a {
+    color: #4b3038;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 0 18px;
+    transition: color 0.3s ease;
+}
+
+.links a:hover {
+    color: #b85f7d;
+}
+
+.links .account-icon,
+.links .account-icone,
+.links .cart-icon {
+    color: #4b3038;
+    font-size: 24px;
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+.links .account-icon:hover,
+.links .account-icone:hover,
+.links .cart-icon:hover {
+    color: #b85f7d;
+}
+
+
+/* ===== 3. Header Section ===== */
+
+header {
+    text-align: center;
+    padding: 40px 20px 50px;
+}
+
+header h1 {
+    color: #a34f6e;
+    font-size: 48px;
+    margin: 5px 0 12px;
+}
+
+header h2 {
+    color: #765660;
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 1.6;
+    margin: 0 auto 15px;
+}
+
+header h4 {
+    color: #9b5069;
+    font-size: 18px;
+    margin: 25px 0 0;
+}
+
+
+/* ===== 4. Products Grid ===== */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-content: center;
+    align-items: stretch;
+    gap: 28px;
+    max-width: 1400px;
+    margin: 0 auto 40px;
+    padding: 0 10px;
+}
+
+
+/* ===== 5. Product Cards ===== */
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #f1d6df;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    box-shadow: 0 4px 12px rgba(75, 48, 56, 0.06);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(75, 48, 56, 0.12);
+}
+
+
+/* ===== 6. Product Images ===== */
+
+.card img {
+    width: 100%;
+    height: 243px;
+    object-fit: contain;
+    display: block;
+    background-color: #fff8fa;
+    border-radius: 12px;
+}
+
+
+/* ===== 7. Product Titles ===== */
+
+.card h3:first-of-type {
+    color: #4b3038;
+    font-size: 19px;
+    margin: 17px 0 5px;
+}
+
+.card h3:nth-of-type(2) {
+    color: #4b3038;
+    font-size: 18px;
+    margin: 5px 0 12px;
+}
+
+
+/* ===== 8. Product Description ===== */
+
+.card p {
+    color: #765660;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+
+/* ===== 9. Product Price ===== */
+
+.card p:last-of-type {
+    color: #9b5069;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: auto;
+    margin-bottom: 20px;
+}
+
+
+/* ===== 10. Add To Cart Button ===== */
+
+.card button {
+    width: 100%;
+    background-color: #d88ca5;
+    color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.card button:hover {
+    background-color: #b85f7d;
+}
+
+
+/* ===== 11. Tablet Responsive ===== */
+
+@media (max-width: 1000px) {
+
+    .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ===== 12. Mobile Responsive ===== */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .links a {
+        margin: 8px;
+        font-size: 15px;
+    }
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    header h2 {
+        font-size: 17px;
+    }
+
+    header h4 {
+        font-size: 16px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        padding: 0 12px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+    .card h3:first-of-type {
+        font-size: 16px;
+    }
+
+    .card h3:nth-of-type(2) {
+        font-size: 15px;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+
+    .card button {
+        font-size: 14px;
+        padding: 12px 10px;
+    }
+
+}
+
+
+/* ===== 13. Small Mobile Screens ===== */
+
+@media (max-width: 450px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+        margin: auto;
+    }
+
+}
